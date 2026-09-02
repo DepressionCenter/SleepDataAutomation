@@ -3,7 +3,11 @@
 # Sleep Data Automation™
 
 ## Description
-Automated sleep data cleanup and processing to harmonize Fitbit data obtained via Fitabase with self-reported sleep diary entries sent via SMS-to-Email. This project uses Microsoft Power Automate for processing sleep diary entries in a shared mailbox, and Excel / Power Query for loading and cleaning sleep stages and HRV data.
+Sleep Data Automation™ is an open-source Microsoft Power Automate and Excel Power Query workflow for cleaning and harmonizing Fitbit or Fitabase sleep data with self-reported sleep diaries received by SMS-to-email.
+
+The pipeline identifies main sleep episodes and naps, reconciles reported and device times, calculates sleep duration, sleep-stage, and heart-rate-variability metrics such as RMSSD, HF, and LF, applies manual overrides, and produces participant-by-day outputs plus weekly summaries.
+
+It is designed for sleep and digital-health researchers who need a repeatable workflow for combining wearable sensor data with participant-reported sleep timing.
 
 ### What this automation does:
 + Parse sms-to-email messages to get a list of sleep markers (self-reported sleep/wake times) into a spreadsheet
